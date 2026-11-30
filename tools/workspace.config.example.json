@@ -1,0 +1,7 @@
+{
+  "company": "Example Org",
+  "owner": { "name": "Pat Example", "slug": "pat-example", "timezone": "UTC" },
+  "manager": { "name": "Sam Example", "slug": "sam-example" },
+  "topics": ["alpha", "beta", "ops"],
+  "paths": { "notes": "notes", "chat_archive": ["chat"], "skip_dirs": [".sweep", "scratch"] }
+}
